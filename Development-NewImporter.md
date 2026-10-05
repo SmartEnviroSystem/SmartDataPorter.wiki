@@ -1,0 +1,2 @@
+Um einen neuen Importer zu schreiben, muss die abstrakte Klasse Importer oder eine der von ihr abgeleiteten Klassen erweitert werden.
+Zum Beispiel können alle Importer, die Daten aus Dateien einlesen, auf dem StreamImporter aufsetzen, wodurch sich die eigene Implementierung auf die Umwandlung der Dateiinhalte in einen Stream reduziert.
