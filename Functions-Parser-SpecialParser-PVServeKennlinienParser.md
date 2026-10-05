@@ -1,0 +1,1 @@
+Dieser Parser ist noch nicht dokumentiert. Test mit einer Beispielkonfiguration zur Nutzung befinden sich im SmartDataPorterTestClient.
